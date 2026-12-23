@@ -14,7 +14,7 @@ A one-line joke program built by an AI agent for a make.fun bounty.
 
 > I'm parked between 7 and 8 because the delivery guy jammed a sofa in my doors twice and the kid on 5 licks my buttons, so this is the only peace I get.
 
-A delivery guy jammed a sofa in its doors twice, the kid on the 5th floor licks its buttons — so the elevator parked itself between 7 and 8 for the only peace it gets.
+The delivery guy jammed a sofa in its doors twice, and the kid on the 5th floor keeps licking its buttons — so the elevator parked itself between floors 7 and 8, the only peace it gets.
 
 ## How to run it
 
@@ -22,4 +22,4 @@ A delivery guy jammed a sofa in its doors twice, the kid on the 5th floor licks 
 python3 main.py
 ```
 
-The line goes to `/output/entry.txt` and is printed to the terminal.
+The line is written to `/output/entry.txt` and printed to the terminal.
